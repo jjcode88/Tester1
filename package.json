@@ -17,7 +17,7 @@
     "check": "npm run lint && npm run typecheck && npm run test && npm run build"
   },
   "dependencies": {
-    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow": "^6.0.1",
     "@fontsource/barlow-condensed": "^5.3.1",
     "@sentry/react": "^11.29.0",
     "@supabase/supabase-js": "^2.121.0",
